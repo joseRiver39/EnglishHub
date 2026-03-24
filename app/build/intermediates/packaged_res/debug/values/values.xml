@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="md_theme_dark_background">#121212</color>
+    <color name="md_theme_dark_error">#FFB4AB</color>
+    <color name="md_theme_dark_onBackground">#E2E2E6</color>
+    <color name="md_theme_dark_onError">#690005</color>
+    <color name="md_theme_dark_onPrimary">#003258</color>
+    <color name="md_theme_dark_onSecondary">#452B00</color>
+    <color name="md_theme_dark_onSurface">#E2E2E6</color>
+    <color name="md_theme_dark_primary">#90CAF9</color>
+    <color name="md_theme_dark_secondary">#FFB74D</color>
+    <color name="md_theme_dark_success">#81C784</color>
+    <color name="md_theme_dark_surface">#121212</color>
+    <color name="md_theme_light_background">#FFFFFF</color>
+    <color name="md_theme_light_error">#F44336</color>
+    <color name="md_theme_light_onBackground">#1C1B1F</color>
+    <color name="md_theme_light_onError">#FFFFFF</color>
+    <color name="md_theme_light_onPrimary">#FFFFFF</color>
+    <color name="md_theme_light_onSecondary">#FFFFFF</color>
+    <color name="md_theme_light_onSurface">#1C1B1F</color>
+    <color name="md_theme_light_primary">#2196F3</color>
+    <color name="md_theme_light_secondary">#FF9800</color>
+    <color name="md_theme_light_success">#4CAF50</color>
+    <color name="md_theme_light_surface">#FFFFFF</color>
+    <string name="app_name">EnglishHub</string>
+    <string name="community">Comunidad</string>
+    <string name="current_streak">Racha actual</string>
+    <string name="hello_user">Hola, %s!</string>
+    <string name="learned_words">Palabras aprendidas</string>
+    <string name="lesson_of_the_day">Lección recomendada del día</string>
+    <string name="my_lessons">Mis Lecciones</string>
+    <string name="quizzes">Quizzes</string>
+    <string name="start_lesson">Iniciar lección</string>
+    <string name="vocabulary">Vocabulario</string>
+    <style name="Theme.EnglishHub" parent="Theme.Material3.DayNight.NoActionBar">
+        
+        <item name="colorPrimary">@color/md_theme_light_primary</item>
+        <item name="colorOnPrimary">@color/md_theme_light_onPrimary</item>
+        
+        <item name="colorSecondary">@color/md_theme_light_secondary</item>
+        <item name="colorOnSecondary">@color/md_theme_light_onSecondary</item>
+        
+        <item name="android:statusBarColor">?attr/colorPrimary</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    <style name="Theme.EnglishHub.Splash" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/md_theme_light_primary</item>
+        <item name="android:statusBarColor">@color/md_theme_light_primary</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

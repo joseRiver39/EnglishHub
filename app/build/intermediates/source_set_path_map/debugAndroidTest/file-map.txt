@@ -1,0 +1,6 @@
+com.englishhub.test.app-jetified-annotation-experimental-1.3.0-0 C:\Users\ANTONIO\.gradle\caches\transforms-3\a7b5cb280af5865e67e588af3046c54f\transformed\jetified-annotation-experimental-1.3.0\res
+com.englishhub.test.app-jetified-core-1.5.0-1 C:\Users\ANTONIO\.gradle\caches\transforms-3\cf64ef5d980801a2176731dd7e8de75d\transformed\jetified-core-1.5.0\res
+com.englishhub.test.app-androidTest-2 C:\Users\ANTONIO\Desktop\AppTraslator\EnglishHub\app\build\generated\res\resValues\androidTest\debug
+com.englishhub.test.app-mergeDebugAndroidTestResources-3 C:\Users\ANTONIO\Desktop\AppTraslator\EnglishHub\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.englishhub.test.app-mergeDebugAndroidTestResources-4 C:\Users\ANTONIO\Desktop\AppTraslator\EnglishHub\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.englishhub.test.app-merged_res-5 C:\Users\ANTONIO\Desktop\AppTraslator\EnglishHub\app\build\intermediates\merged_res\debugAndroidTest

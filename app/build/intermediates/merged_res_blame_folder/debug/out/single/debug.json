@@ -1,0 +1,70 @@
+[
+    {
+        "merged": "C:\\Users\\ANTONIO\\.gradle\\daemon\\8.0\\com.englishhub.app-merged_res-63:\\layout_item_lesson.xml.flat",
+        "source": "C:\\Users\\ANTONIO\\.gradle\\daemon\\8.0\\com.englishhub.app-main-65:\\layout\\item_lesson.xml"
+    },
+    {
+        "merged": "C:\\Users\\ANTONIO\\.gradle\\daemon\\8.0\\com.englishhub.app-merged_res-63:\\layout_fragment_profile.xml.flat",
+        "source": "C:\\Users\\ANTONIO\\.gradle\\daemon\\8.0\\com.englishhub.app-main-65:\\layout\\fragment_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\ANTONIO\\.gradle\\daemon\\8.0\\com.englishhub.app-merged_res-63:\\layout_item_quiz.xml.flat",
+        "source": "C:\\Users\\ANTONIO\\.gradle\\daemon\\8.0\\com.englishhub.app-main-65:\\layout\\item_quiz.xml"
+    },
+    {
+        "merged": "C:\\Users\\ANTONIO\\.gradle\\daemon\\8.0\\com.englishhub.app-merged_res-63:\\navigation_nav_graph.xml.flat",
+        "source": "C:\\Users\\ANTONIO\\.gradle\\daemon\\8.0\\com.englishhub.app-main-65:\\navigation\\nav_graph.xml"
+    },
+    {
+        "merged": "C:\\Users\\ANTONIO\\.gradle\\daemon\\8.0\\com.englishhub.app-merged_res-63:\\layout_fragment_quizzes.xml.flat",
+        "source": "C:\\Users\\ANTONIO\\.gradle\\daemon\\8.0\\com.englishhub.app-main-65:\\layout\\fragment_quizzes.xml"
+    },
+    {
+        "merged": "C:\\Users\\ANTONIO\\.gradle\\daemon\\8.0\\com.englishhub.app-merged_res-63:\\layout_fragment_community.xml.flat",
+        "source": "C:\\Users\\ANTONIO\\.gradle\\daemon\\8.0\\com.englishhub.app-main-65:\\layout\\fragment_community.xml"
+    },
+    {
+        "merged": "C:\\Users\\ANTONIO\\.gradle\\daemon\\8.0\\com.englishhub.app-merged_res-63:\\layout_fragment_lessons.xml.flat",
+        "source": "C:\\Users\\ANTONIO\\.gradle\\daemon\\8.0\\com.englishhub.app-main-65:\\layout\\fragment_lessons.xml"
+    },
+    {
+        "merged": "C:\\Users\\ANTONIO\\.gradle\\daemon\\8.0\\com.englishhub.app-merged_res-63:\\layout_item_vocabulary.xml.flat",
+        "source": "C:\\Users\\ANTONIO\\.gradle\\daemon\\8.0\\com.englishhub.app-main-65:\\layout\\item_vocabulary.xml"
+    },
+    {
+        "merged": "C:\\Users\\ANTONIO\\.gradle\\daemon\\8.0\\com.englishhub.app-merged_res-63:\\menu_bottom_nav_menu.xml.flat",
+        "source": "C:\\Users\\ANTONIO\\.gradle\\daemon\\8.0\\com.englishhub.app-main-65:\\menu\\bottom_nav_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\ANTONIO\\.gradle\\daemon\\8.0\\com.englishhub.app-merged_res-63:\\layout_activity_splash.xml.flat",
+        "source": "C:\\Users\\ANTONIO\\.gradle\\daemon\\8.0\\com.englishhub.app-main-65:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\ANTONIO\\.gradle\\daemon\\8.0\\com.englishhub.app-merged_res-63:\\layout_fragment_home.xml.flat",
+        "source": "C:\\Users\\ANTONIO\\.gradle\\daemon\\8.0\\com.englishhub.app-main-65:\\layout\\fragment_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\ANTONIO\\.gradle\\daemon\\8.0\\com.englishhub.app-merged_res-63:\\layout_fragment_quiz_execution.xml.flat",
+        "source": "C:\\Users\\ANTONIO\\.gradle\\daemon\\8.0\\com.englishhub.app-main-65:\\layout\\fragment_quiz_execution.xml"
+    },
+    {
+        "merged": "C:\\Users\\ANTONIO\\.gradle\\daemon\\8.0\\com.englishhub.app-merged_res-63:\\layout_item_user_leaderboard.xml.flat",
+        "source": "C:\\Users\\ANTONIO\\.gradle\\daemon\\8.0\\com.englishhub.app-main-65:\\layout\\item_user_leaderboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\ANTONIO\\.gradle\\daemon\\8.0\\com.englishhub.app-merged_res-63:\\layout_fragment_lesson_detail.xml.flat",
+        "source": "C:\\Users\\ANTONIO\\.gradle\\daemon\\8.0\\com.englishhub.app-main-65:\\layout\\fragment_lesson_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\ANTONIO\\.gradle\\daemon\\8.0\\com.englishhub.app-merged_res-63:\\layout_fragment_vocabulary.xml.flat",
+        "source": "C:\\Users\\ANTONIO\\.gradle\\daemon\\8.0\\com.englishhub.app-main-65:\\layout\\fragment_vocabulary.xml"
+    },
+    {
+        "merged": "C:\\Users\\ANTONIO\\.gradle\\daemon\\8.0\\com.englishhub.app-merged_res-63:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\ANTONIO\\.gradle\\daemon\\8.0\\com.englishhub.app-main-65:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "com.englishhub.app-merged_res-63:/layout_fragment_home.xml.flat",
+        "source": "com.englishhub.app-main-65:/layout/fragment_home.xml"
+    }
+]

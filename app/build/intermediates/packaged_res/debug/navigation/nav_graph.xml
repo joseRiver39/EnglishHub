@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/nav_home">
+
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="com.englishhub.ui.fragment.HomeFragment"
+        android:label="Home"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/nav_lessons"
+        android:name="com.englishhub.ui.fragment.LessonsFragment"
+        android:label="Lecciones"
+        tools:layout="@layout/fragment_lessons" />
+
+    <fragment
+        android:id="@+id/nav_vocabulary"
+        android:name="com.englishhub.ui.fragment.VocabularyFragment"
+        android:label="Vocabulario"
+        tools:layout="@layout/fragment_vocabulary" />
+        
+    <fragment
+        android:id="@+id/nav_quizzes"
+        android:name="com.englishhub.ui.fragment.QuizzesFragment"
+        android:label="Quizzes"
+        tools:layout="@layout/fragment_quizzes" />
+
+    <fragment
+        android:id="@+id/nav_lesson_detail"
+        android:name="com.englishhub.ui.fragment.LessonDetailFragment"
+        android:label="Contenido"
+        tools:layout="@layout/fragment_lesson_detail">
+        <argument
+            android:name="lessonId"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_quiz_execution"
+        android:name="com.englishhub.ui.fragment.QuizExecutionFragment"
+        android:label="Quiz"
+        tools:layout="@layout/fragment_quiz_execution">
+        <argument
+            android:name="quizId"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_community"
+        android:name="com.englishhub.ui.fragment.CommunityFragment"
+        android:label="Comunidad"
+        tools:layout="@layout/fragment_community" />
+
+    <fragment
+        android:id="@+id/nav_profile"
+        android:name="com.englishhub.ui.fragment.ProfileFragment"
+        android:label="Perfil"
+        tools:layout="@layout/fragment_profile" />
+</navigation>

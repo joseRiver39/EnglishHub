@@ -1,0 +1,3 @@
+com.englishhub.test
+style WhiteBackgroundDialogTheme
+style WhiteBackgroundTheme
