@@ -23,7 +23,6 @@ class LessonViewModel @Inject constructor(
 
     fun loadLessonsForLevel(nivel: String) {
         viewModelScope.launch {
-            lessonRepository.checkAndPrepopulate()
             lessonRepository.getLessonsForLevel(nivel).collect { lessonList ->
                 _lessons.value = lessonList
             }

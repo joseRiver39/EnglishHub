@@ -16,8 +16,8 @@ interface VocabularyDao {
     fun getVocabularyByCategoria(categoriaParam: String): Flow<List<Vocabulary>>
 
     @Insert(onConflict = OnConflictStrategy.REPLACE)
-    fun insertVocabulary(vocabulary: List<Vocabulary>)
+    suspend fun insertVocabulary(vocabulary: List<Vocabulary>)
 
     @Query("UPDATE vocabulary SET aprendida = :aprendida WHERE id = :id")
-    fun updateAprendida(id: String, aprendida: Boolean)
+    suspend fun updateAprendida(id: String, aprendida: Boolean)
 }

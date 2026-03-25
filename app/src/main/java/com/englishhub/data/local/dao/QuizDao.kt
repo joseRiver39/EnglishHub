@@ -14,11 +14,11 @@ interface QuizDao {
     fun getQuizzesByNivel(nivelParam: String): Flow<List<Quiz>>
 
     @Query("SELECT * FROM questions WHERE quizId = :quizId")
-    fun getQuestionsForQuiz(quizId: String): List<Question>
+    suspend fun getQuestionsForQuiz(quizId: String): List<Question>
 
     @Insert(onConflict = OnConflictStrategy.REPLACE)
-    fun insertQuizzes(quizzes: List<Quiz>)
+    suspend fun insertQuizzes(quizzes: List<Quiz>)
 
     @Insert(onConflict = OnConflictStrategy.REPLACE)
-    fun insertQuestions(questions: List<Question>)
+    suspend fun insertQuestions(questions: List<Question>)
 }
