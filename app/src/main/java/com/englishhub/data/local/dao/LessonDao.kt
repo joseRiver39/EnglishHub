@@ -13,8 +13,8 @@ interface LessonDao {
     fun getLessonsByNivel(nivelParam: String): Flow<List<Lesson>>
 
     @Query("SELECT * FROM lessons WHERE id = :lessonId")
-    fun getLessonById(lessonId: String): Lesson?
+    suspend fun getLessonById(lessonId: String): Lesson?
 
     @Insert(onConflict = OnConflictStrategy.REPLACE)
-    fun insertLessons(lessons: List<Lesson>)
+    suspend fun insertLessons(lessons: List<Lesson>)
 }

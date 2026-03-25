@@ -13,11 +13,11 @@ interface UserDao {
     fun getUserById(userId: String): Flow<User?>
 
     @Insert(onConflict = OnConflictStrategy.REPLACE)
-    fun insertUser(user: User)
+    suspend fun insertUser(user: User)
 
     @Query("SELECT * FROM users")
-    fun getAllUsersSync(): List<User>
+    suspend fun getAllUsers(): List<User>
 
     @Query("UPDATE users SET puntosTotales = puntosTotales + :puntos WHERE id = :userId")
-    fun updatePuntos(userId: String, puntos: Int): Int
+    suspend fun updatePuntos(userId: String, puntos: Int): Int
 }
